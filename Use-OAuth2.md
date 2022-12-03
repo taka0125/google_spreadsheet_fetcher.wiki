@@ -83,5 +83,5 @@ sheet_key = 'example_sheet_id'
 
 fetcher = GoogleSpreadsheetFetcher::Fetcher.new(sheet_key, GoogleSpreadsheetFetcher.config.user_id)
 
-fetcher.fetch_all_rows_by!(index: 0)
+pp fetcher.fetch_all_rows_by!(index: 0)
 ```
