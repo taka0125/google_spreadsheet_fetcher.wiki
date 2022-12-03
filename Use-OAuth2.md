@@ -76,7 +76,8 @@ GoogleSpreadsheetFetcher.configure do |config|
   config.credential_store_file = 'path_to_client_secret.json' # アクセストークンの保管場所
   config.user_id = 'sample'
 
-  config.default_authorizer = ::GoogleSpreadsheetFetcher::Authorizer::Oauth2::Authorizer.new
+  # デフォルトで設定されるので未指定でも良い
+  config.authorizer = ::GoogleSpreadsheetFetcher::Authorizer::Oauth2::Authorizer.new
 end
 
 sheet_key = 'example_sheet_id'
