@@ -21,6 +21,17 @@
 
 OAuthのリダイレクトを受け付けるサーバ用の設定
 
+## Gemfile
+
+```
+source "https://rubygems.org"
+
+gem 'google_spreadsheet_fetcher'
+gem 'rack'
+gem 'rackup'
+gem 'rack-session'
+```
+
 ## Rack
 
 ```ruby
