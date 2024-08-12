@@ -46,7 +46,7 @@ end
 
 app = GoogleSpreadsheetFetcher::Authorizer::Oauth2::RackApplication.new
 
-use Rack::Session::Cookie, app.cookie_settings
+use Rack::Session::Cookie, app.cookie_settings(secret: SecureRandom.hex(64))
 run app
 ```
 
