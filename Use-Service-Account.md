@@ -1,3 +1,5 @@
+https://github.com/taka0125/google_spreadsheet_fetcher/tree/main/samples/service_account
+
 # GCPプロジェクトを作成し、設定をする
 
 ## 1. Google Sheets API を有効にする
